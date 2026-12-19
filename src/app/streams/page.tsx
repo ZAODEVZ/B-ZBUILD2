@@ -26,6 +26,7 @@ function Row({ s }: { s: LoggedStream }) {
       <span className="text-sm text-white/40 sm:w-28 shrink-0">{label(s.date)}</span>
       <a href={watchUrl(s)} className="flex-1 hover:text-white text-white/80">
         {s.title}
+        {s.zaal === "likely" && <span className="ml-2 text-xs text-white/40">(likely, not checked)</span>}
       </a>
       <span className="text-xs text-white/40 shrink-0 flex gap-3">
         {length(s.minutes)}
