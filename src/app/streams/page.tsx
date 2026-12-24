@@ -50,7 +50,7 @@ export default function StreamLogPage() {
           <span className="text-[#e0ddaa]">Every</span> <span className="text-[#F1C40F]">stream</span>
         </h1>
         <p className="mt-3 text-white/60 max-w-2xl">
-          Every Ohnahji B stream and video on Twitch and YouTube, {streamLog.length} in all. The ones with BetterCallZaal come first.
+          Ohnahji B streams and videos on Twitch and YouTube as of 19 Dec, {streamLog.length} in all, without Shorts or Twitch highlights. The ones with BetterCallZaal come first.
         </p>
 
         <h2 className="mt-10 text-xl font-semibold text-[#e0ddaa]">With BetterCallZaal ({withZaal.length})</h2>
